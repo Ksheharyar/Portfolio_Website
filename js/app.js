@@ -84,7 +84,6 @@
 
   function renderProfile() {
     const p = portfolioData.profile;
-    document.getElementById('nav-name').textContent = p.name;
     document.getElementById('hero-name').textContent = p.name;
     document.getElementById('hero-subtitle').textContent = p.subtitle;
     const heroImg = document.getElementById('hero-img');

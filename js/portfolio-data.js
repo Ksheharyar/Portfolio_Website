@@ -58,6 +58,16 @@ window.DEFAULT_PORTFOLIO_DATA = {
         "Managed end-to-end client communication, revision cycles, and final delivery independently.",
         "Developed and published multiple indie games on Google Play Store and Itch.io."
       ]
+    },
+    {
+      id: "pluto-money-freelance",
+      role: "Freelance Content Creator & Writer",
+      company: "Pluto Money",
+      period: "Jan 2025 – Jul 2025",
+      highlights: [
+        "Created and wrote engaging content for Pluto Money, maintaining consistent quality and tone across deliverables.",
+        "Applied strong hands-on knowledge of AI tools and modern AI models to research, draft, and accelerate content workflows."
+      ]
     }
   ],
 
