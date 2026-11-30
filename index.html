@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohd Sheharyar | Game Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Mohd Sheharyar — Game Developer specializing in Unreal Engine 5, Unity, VR, Gameplay Mechanics, and Cinematics." />
+
+  <!-- Fonts matching the original aesthetic + modern UI legibility -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;500;700&family=Hepta+Slab:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css?v=2" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand">
+        <span class="brand-dot"></span>
+        <span id="nav-name">Mohd Sheharyar</span>
+      </a>
+
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#about">About &amp; Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#playstore">Play Store</a>
+        <a href="#itchio">Itch.io</a>
+        <a href="#contact">Contact</a>
+        <div class="nav-actions">
+          <button class="btn-icon" id="theme-toggle" title="Switch Theme (Dark / Warm Cream)" aria-label="Toggle Theme">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+          </button>
+          <button class="btn btn-outline btn-sm" id="open-editor-btn" title="Add or Edit Content">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 20h9"></path>
+              <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+            </svg>
+            Manage Content
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">Portfolio</div>
+        <h1 class="hero-title" id="hero-name">Mohd Sheharyar</h1>
+        <p class="hero-subtitle" id="hero-subtitle">Unreal Engine 5 • Unity • VR • Gameplay &amp; Cinematics</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">Explore Projects</a>
+          <button type="button" class="btn btn-outline" id="open-contact-modal-btn">Get in Touch</button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img id="hero-img" src="assets/images/cc4989ab-8a2a-40af-872d-ff6665a2b839-chatgpt_imag.jpg" alt="Mohd Sheharyar — Game Developer Illustration" />
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Skills Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Introduction</span>
+        <h2>About Me</h2>
+      </div>
+      <div class="about-card">
+        <p class="about-text" id="about-text"></p>
+        <p class="about-closing" id="about-closing"></p>
+      </div>
+
+      <div class="skills-block">
+        <h3 class="subsection-title">Skills &amp; Expertise</h3>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Work History</span>
+        <h2>Experience</h2>
+      </div>
+      <div class="experience-list" id="experience-list"></div>
+    </div>
+  </section>
+
+  <!-- Video Projects Section -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Showreel &amp; Demos</span>
+        <h2>Projects</h2>
+        <p class="section-desc">Cinematics, gameplay mechanics, multiplayer prototypes, and VR simulations.</p>
+      </div>
+
+      <div class="filter-bar" id="project-filters"></div>
+      <div class="projects-grid" id="projects-grid"></div>
+    </div>
+  </section>
+
+  <!-- Play Store Games Section -->
+  <section class="section" id="playstore">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Mobile Releases</span>
+        <h2>Games on Google Play Store</h2>
+      </div>
+      <div class="games-grid two-col" id="playstore-grid"></div>
+    </div>
+  </section>
+
+  <!-- Itch.io Games Section -->
+  <section class="section section-alt" id="itchio">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Indie Releases</span>
+        <h2>Games on Itch.io</h2>
+      </div>
+      <div class="itch-list" id="itch-list"></div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact-section" id="contact">
+    <div class="contact-bg" id="contact-bg"></div>
+    <div class="contact-overlay"></div>
+    <div class="container contact-container">
+      <div class="section-header">
+        <span class="section-tag">Connect</span>
+        <h2>Contact Info</h2>
+      </div>
+      <div class="contact-grid" id="contact-grid"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>Credits: <strong id="footer-credits">Mohd Sheharyar</strong></p>
+      <div class="footer-actions">
+        <button class="link-btn" id="footer-manage-btn">+ Add / Edit Content</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Screenshots -->
+  <div class="modal-backdrop" id="lightbox-modal" aria-hidden="true">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close Preview">&times;</button>
+      <img id="lightbox-img" src="" alt="Game Screenshot Preview" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Content Manager Drawer / Modal -->
+  <div class="modal-backdrop" id="editor-modal" aria-hidden="true">
+    <div class="editor-panel">
+      <div class="editor-header">
+        <div>
+          <h2>Content Manager</h2>
+          <p class="editor-subtitle">Add or edit content live. Download <code>portfolio-data.js</code> to save permanently.</p>
+        </div>
+        <button class="editor-close" id="editor-close" aria-label="Close Editor">&times;</button>
+      </div>
+
+      <div class="editor-tabs">
+        <button class="tab-btn active" data-tab="add-video">+ Add Video Project</button>
+        <button class="tab-btn" data-tab="add-game">+ Add Game</button>
+        <button class="tab-btn" data-tab="add-experience">+ Add Experience</button>
+        <button class="tab-btn" data-tab="manage-items">Manage Existing</button>
+        <button class="tab-btn" data-tab="edit-profile">Profile &amp; Skills</button>
+      </div>
+
+      <div class="editor-body">
+        <!-- Tab 1: Add Video Project -->
+        <div class="tab-pane active" id="tab-add-video">
+          <form id="form-add-video" class="editor-form">
+            <div class="form-group">
+              <label for="vid-title">Project Title *</label>
+              <input type="text" id="vid-title" placeholder="e.g. Boss Fight AI Demo in UE5" required />
+            </div>
+            <div class="form-group">
+              <label for="vid-url">YouTube Video / Shorts URL *</label>
+              <input type="url" id="vid-url" placeholder="https://youtu.be/... or https://youtube.com/watch?v=..." required />
+            </div>
+            <div class="form-group">
+              <label for="vid-category">Category</label>
+              <select id="vid-category">
+                <option value="Unreal Engine 5">Unreal Engine 5</option>
+                <option value="Gameplay">Gameplay</option>
+                <option value="Cinematics">Cinematics</option>
+                <option value="Unity & VR">Unity &amp; VR</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="vid-desc">Description</label>
+              <textarea id="vid-desc" rows="3" placeholder="Short description of the project..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Add Video Project</button>
+          </form>
+        </div>
+
+        <!-- Tab 2: Add Game -->
+        <div class="tab-pane" id="tab-add-game">
+          <form id="form-add-game" class="editor-form">
+            <div class="form-group">
+              <label for="game-platform">Platform *</label>
+              <select id="game-platform">
+                <option value="itch">Itch.io</option>
+                <option value="playstore">Google Play Store</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="game-title">Game Title *</label>
+              <input type="text" id="game-title" placeholder="e.g. Shadow Arena" required />
+            </div>
+            <div class="form-group">
+              <label for="game-url">Game Store / Itch.io URL *</label>
+              <input type="url" id="game-url" placeholder="https://mohd-sheharyar.itch.io/..." required />
+            </div>
+            <div class="form-group">
+              <label for="game-img-url">Screenshot Image Path or URL</label>
+              <input type="text" id="game-img-url" placeholder="assets/images/my-game.jpg or https://..." />
+              <small class="form-hint">Or pick a local image file below to preview (note: for hosting, place images in <code>assets/images/</code>).</small>
+              <input type="file" id="game-img-file" accept="image/*" class="file-input" />
+            </div>
+            <button type="submit" class="btn btn-primary">Add Game</button>
+          </form>
+        </div>
+
+        <!-- Tab 3: Add Experience -->
+        <div class="tab-pane" id="tab-add-experience">
+          <form id="form-add-experience" class="editor-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="exp-role">Role / Title *</label>
+                <input type="text" id="exp-role" placeholder="e.g. XR / VR Developer Intern" required />
+              </div>
+              <div class="form-group">
+                <label for="exp-company">Company *</label>
+                <input type="text" id="exp-company" placeholder="e.g. 8chili" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="exp-period">Period / Type</label>
+              <input type="text" id="exp-period" placeholder="e.g. Internship • 2025" />
+            </div>
+            <div class="form-group">
+              <label for="exp-highlights">Highlights (one per line) *</label>
+              <textarea id="exp-highlights" rows="5" placeholder="Built custom tools in C#&#10;Modified SDK features..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Add Experience</button>
+          </form>
+        </div>
+
+        <!-- Tab 3: Manage Existing -->
+        <div class="tab-pane" id="tab-manage-items">
+          <div id="manage-lists" class="manage-lists"></div>
+        </div>
+
+        <!-- Tab 4: Profile & Skills -->
+        <div class="tab-pane" id="tab-edit-profile">
+          <form id="form-edit-profile" class="editor-form">
+            <div class="form-group">
+              <label for="prof-name">Name</label>
+              <input type="text" id="prof-name" required />
+            </div>
+            <div class="form-group">
+              <label for="prof-subtitle">Tagline / Subtitle</label>
+              <input type="text" id="prof-subtitle" />
+            </div>
+            <div class="form-group">
+              <label for="prof-about">About Bio</label>
+              <textarea id="prof-about" rows="4"></textarea>
+            </div>
+            <div class="form-group">
+              <label for="prof-skills">Skills (one per line)</label>
+              <textarea id="prof-skills" rows="6"></textarea>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="prof-email">Email</label>
+                <input type="email" id="prof-email" />
+              </div>
+              <div class="form-group">
+                <label for="prof-phone">Phone Number</label>
+                <input type="tel" id="prof-phone" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="prof-linkedin">LinkedIn URL</label>
+              <input type="url" id="prof-linkedin" />
+            </div>
+            <button type="submit" class="btn btn-primary">Save Profile &amp; Skills</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="editor-footer">
+        <button class="btn btn-danger-outline btn-sm" id="reset-data-btn">Reset to Default</button>
+        <div class="editor-export-actions">
+          <button class="btn btn-primary btn-sm" id="download-data-btn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            Download portfolio-data.js
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Get in Touch Modal -->
+  <div class="modal-backdrop" id="contact-modal" aria-hidden="true">
+    <div class="contact-modal-panel">
+      <div class="editor-header">
+        <div>
+          <h2>Get in Touch</h2>
+          <p class="editor-subtitle">Choose how you'd like to reach Mohd Sheharyar</p>
+        </div>
+        <button class="editor-close" id="contact-modal-close" aria-label="Close Contact Modal">&times;</button>
+      </div>
+      <div class="contact-modal-body" id="contact-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="js/portfolio-data.js?v=2"></script>
+  <script src="js/app.js?v=2"></script>
+</body>
+</html>
