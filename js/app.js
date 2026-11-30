@@ -1,5 +1,5 @@
 (function () {
-  const STORAGE_KEY = 'sheharyar_portfolio_data_v2';
+  const STORAGE_KEY = 'sheharyar_portfolio_data_v3';
   const THEME_KEY = 'sheharyar_portfolio_theme';
 
   let portfolioData = loadData();
@@ -412,8 +412,8 @@
     editorModal.setAttribute('aria-hidden', 'true');
   }
 
-  document.getElementById('open-editor-btn').addEventListener('click', openEditor);
-  document.getElementById('footer-manage-btn').addEventListener('click', openEditor);
+  document.getElementById('open-editor-btn')?.addEventListener('click', openEditor);
+  document.getElementById('footer-manage-btn')?.addEventListener('click', openEditor);
   document.getElementById('editor-close').addEventListener('click', closeEditor);
   editorModal.addEventListener('click', (e) => {
     if (e.target === editorModal) closeEditor();

@@ -13,7 +13,7 @@ window.DEFAULT_PORTFOLIO_DATA = {
     title: "Game Developer & Technical Designer",
     subtitle: "Unreal Engine 5 • Unity • VR • Gameplay & Cinematics",
     heroImage: "assets/images/cc4989ab-8a2a-40af-872d-ff6665a2b839-chatgpt_imag.jpg",
-    about: "Hi, I'm Mohd Sheharyar, a passionate game developer currently in my third year of college. Over the past few years, I have worked on multiple game development projects, ranging from immersive Unreal Engine 5 cinematics to fast-paced action and gameplay-driven experiences. I enjoy experimenting with new ideas, designing engaging mechanics, and pushing the boundaries of interactive gameplay. I am constantly motivated to learn, grow, and collaborate with others who share the same passion for creating games.",
+    about: "Hi, I'm Mohd Sheharyar, a passionate game and XR/VR developer currently working as an XR/VR Developer Intern at 8chili. Over the past few years, I have worked on multiple game and VR development projects, ranging from custom C# tools and SDK extensions to immersive Unreal Engine 5 cinematics and fast-paced gameplay-driven experiences. I enjoy experimenting with new ideas, designing engaging mechanics, and pushing the boundaries of interactive gameplay.",
     aboutClosing: "I am always eager to explore new technologies, improve my craft, and contribute creatively and technically to meaningful game development projects.",
     credits: "Mohd Sheharyar"
   },
@@ -39,7 +39,7 @@ window.DEFAULT_PORTFOLIO_DATA = {
       id: "8chili-intern",
       role: "XR / VR Developer Intern",
       company: "8chili",
-      period: "Internship",
+      period: "Current Internship",
       highlights: [
         "Worked across multiple XR/VR projects, contributing to interactive experiences and core VR workflows.",
         "Built custom internal tools using C# to streamline development and improve team productivity.",
